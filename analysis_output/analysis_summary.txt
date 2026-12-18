@@ -1,0 +1,45 @@
+BEYOND THE BARS: FLIPTOP NLP ANALYSIS
+Vitrum VS EJ power
+                           Vitrum  EJ power
+Total bars                 159.00    165.00
+Total words                675.00   1019.00
+Unique words               334.00    483.00
+Repeated occurrences       341.00    536.00
+Lexical diversity (%)       49.48     47.40
+End rhyme density (%)       72.96     71.52
+Internal rhyme candidates    6.00     31.00
+Longest rhyme streak         5.00      4.00
+Exclusive words            234.00    383.00
+
+VOCABULARY COMPARISON
+Shared words: 100
+Exclusive to Vitrum: 234
+Exclusive to EJ power: 383
+Combined vocabulary: 717
+Jaccard similarity: 13.95%
+
+POTENTIAL REBUTTALS
+Similarity threshold: 0.15
+Detected candidates: 525
+
+V. REQUIRED FINDINGS 
+
+Tatlong obserbasyon sa linguistic style:
+1) Mas mahaba ang verse ni EJ power (1019 words laban sa 675 ni Vitrum) at mas marami itong unique words (483 laban sa 334). Pero mas mataas nang kaunti ang lexical diversity ni Vitrum (49.48% laban sa 47.40%), kaya mas mataas ang proportion ng unique words nito.
+2) Sa 2-word phrases, pinaka-madalas kay Vitrum ang 'ka na' (4 beses), samantalang kay EJ power ang 'sa mga' (7 beses). Ipinapakita nito ang paulit-ulit na phrasing sa transcript, hindi awtomatikong tema o kalidad.
+3) Magkalapit ang end-rhyme density (Vitrum: 72.96%; EJ power: 71.52%), pero mas mahaba ang na-detect na sunod-sunod na rhyme run ni Vitrum (5 bars laban sa 4). Mas marami ring internal-rhyme candidates kay EJ power (31 laban sa 6); candidate count ito, hindi sukatan ng galing.
+
+Tatlong halimbawa ng detected end-rhyme patterns:
+1) Vitrum: ko / ako (suffix na 'ko').
+2) Vitrum: naman / dyan / laman (suffix na 'an').
+3) EJ power: arte / diskarte / bigte (suffix na 'te').
+
+Internal rhyme na mukhang tama: sa EJ power, bar 15 ('Cancel, cancel. Ano ako? Parcel?'), na-detect ang 'cancel' / 'parcel' (parehong nagtatapos sa 'cel').
+Posibleng false positive: sa EJ power, bar 20 ('Ang tanong ko, Tang Inaka'), itinuring na rhyme pair ang 'ang' / 'tang' dahil pareho ang huling tatlong letra. Maaaring incidental lang ito, kaya kailangang pakinggan at i-review.
+
+Dalawang potential rebuttal match at assessment:
+- Vitrum bar 13: 'tang ina,' -> EJ power bar 39: 'Tang ina, kung galit ka sa mga pulis,' (similarity 0.568). Malamang hindi genuine na rebuttal: mataas ang score dahil inuulit ang 'tang ina', pero walang sapat na ebidensya na sinasagot ng ikalawang linya ang punto ng una.
+- Vitrum bar 136: 'Hindi yan kailangan' -> EJ power bar 67: 'Hindi na nila kailangan ng papugay mo' (similarity 0.464). Malamang hindi genuine na rebuttal: pareho ang pariralang 'hindi ... kailangan', pero magkaiba ang paksa at konteksto ng dalawang linya.
+
+Limitasyon: spelling/suffix at TF-IDF similarity lang ang gamit; hindi nito nasusukat nang maayos ang bigkas, konteksto, o intensyon ng rebuttal.
+Improvement: gumamit ng phonetic rhyme checking at context-aware semantic similarity, tapos ipa-review pa rin sa tao ang mga candidate.

@@ -1,0 +1,526 @@
+Earlier bar,Later bar,Similarity,Earlier verse,Later verse,Shared terms
+4,1,0.192,ba't yung DMs ko,"Tangina, may asawa daw na kano yung nanay ko",yung
+14,1,0.169,pinag-aagawan daw siya.,"Tangina, may asawa daw na kano yung nanay ko",daw
+17,1,0.198,kasi yung nanay niya ginang-BANG!,"Tangina, may asawa daw na kano yung nanay ko","nanay, yung"
+52,1,0.244,tangina na nakakasakit ka pa.,"Tangina, may asawa daw na kano yung nanay ko",tangina
+72,1,0.189,Kung mahilig ka talaga sa mga kano,"Tangina, may asawa daw na kano yung nanay ko",kano
+92,1,0.19,E may pera yung tatay mo tapos may yaya ka dati.,"Tangina, may asawa daw na kano yung nanay ko","may, yung"
+107,1,0.284,"Nahawakan na, tangina!","Tangina, may asawa daw na kano yung nanay ko",tangina
+127,1,0.167,"Manalo matalo, may pan ticket na ako sa may chemical romance","Tangina, may asawa daw na kano yung nanay ko",may
+129,1,0.282,Yung nanay binaboy,"Tangina, may asawa daw na kano yung nanay ko","nanay, yung"
+131,1,0.177,Pasensya ko yung buhay mo,"Tangina, may asawa daw na kano yung nanay ko",yung
+158,1,0.159,Nanay mo lang tinira pero lahat na kayo alipin,"Tangina, may asawa daw na kano yung nanay ko",nanay
+4,3,0.224,ba't yung DMs ko,May asawa na kano yung nanay ko,yung
+17,3,0.232,kasi yung nanay niya ginang-BANG!,May asawa na kano yung nanay ko,"nanay, yung"
+72,3,0.221,Kung mahilig ka talaga sa mga kano,May asawa na kano yung nanay ko,kano
+75,3,0.156,Kasi may kanta siya,May asawa na kano yung nanay ko,may
+92,3,0.222,E may pera yung tatay mo tapos may yaya ka dati.,May asawa na kano yung nanay ko,"may, yung"
+102,3,0.156,Hawakan ko ba?,May asawa na kano yung nanay ko,
+127,3,0.195,"Manalo matalo, may pan ticket na ako sa may chemical romance",May asawa na kano yung nanay ko,may
+129,3,0.33,Yung nanay binaboy,May asawa na kano yung nanay ko,"nanay, yung"
+131,3,0.207,Pasensya ko yung buhay mo,May asawa na kano yung nanay ko,yung
+158,3,0.186,Nanay mo lang tinira pero lahat na kayo alipin,May asawa na kano yung nanay ko,nanay
+96,4,0.27,Ang tawag dyan maarte.,"Tawag nun, diskarte",tawag
+19,5,0.19,Sigaw ba hanggang mamatay to?,inangto to eh,
+27,5,0.314,Inang to?,inangto to eh,
+54,5,0.29,akin lang to,inangto to eh,
+60,5,0.284,Bullshit na to.,inangto to eh,
+99,5,0.193,"Trip ngayon, pang nerdo eh.",inangto to eh,eh
+100,5,0.344,Wirdo eh.,inangto to eh,eh
+101,5,0.19,Ayaw pa ka pakahawak sa kwelyo eh.,inangto to eh,eh
+135,5,0.198,No to US aggression,inangto to eh,
+141,5,0.194,Buti pa yung mga kalabang Bisaya eh,inangto to eh,eh
+144,5,0.19,At true to the race,inangto to eh,
+54,6,0.337,akin lang to,"Hoy, tuming ka sa akin",akin
+1,7,0.335,Hindi na ako champion.,Magpapakabait na ako.,ako
+3,7,0.216,"Kung di ako champion,",Magpapakabait na ako.,ako
+49,7,0.199,na magbalik ka na,Magpapakabait na ako.,
+61,7,0.182,"Pero ako, sobrang galing.",Magpapakabait na ako.,ako
+62,7,0.166,Di kayo kailangan para mapabuti ako.,Magpapakabait na ako.,ako
+64,7,0.22,nung tinutuli ako.,Magpapakabait na ako.,ako
+76,7,0.306,Ako ay,Magpapakabait na ako.,ako
+127,7,0.156,"Manalo matalo, may pan ticket na ako sa may chemical romance",Magpapakabait na ako.,ako
+1,13,0.315,Hindi na ako champion.,"Ulol, hindi ako titigil mangupal","ako, hindi"
+76,13,0.202,Ako ay,"Ulol, hindi ako titigil mangupal",ako
+98,13,0.159,Hindi yan biling.,"Ulol, hindi ako titigil mangupal",hindi
+114,13,0.222,"Kung tingin mo kupal ka, ulol.","Ulol, hindi ako titigil mangupal",ulol
+136,13,0.175,Hindi yan kailangan,"Ulol, hindi ako titigil mangupal",hindi
+1,14,0.371,Hindi na ako champion.,hanggang hindi ako kinatarma!,"ako, hindi"
+3,14,0.168,"Kung di ako champion,",hanggang hindi ako kinatarma!,ako
+19,14,0.247,Sigaw ba hanggang mamatay to?,hanggang hindi ako kinatarma!,hanggang
+34,14,0.311,Hanggang mag-FlipTop,hanggang hindi ako kinatarma!,hanggang
+64,14,0.171,nung tinutuli ako.,hanggang hindi ako kinatarma!,ako
+68,14,0.162,Hindi PTSD ang gago.,hanggang hindi ako kinatarma!,hindi
+76,14,0.238,Ako ay,hanggang hindi ako kinatarma!,ako
+98,14,0.187,Hindi yan biling.,hanggang hindi ako kinatarma!,hindi
+136,14,0.205,Hindi yan kailangan,hanggang hindi ako kinatarma!,hindi
+76,15,0.165,Ako ay,"Cancel, cancel. Ano ako? Parcel?",ako
+24,16,0.152,Kung tingin mo wala akong pamilya,May napanood akong reels nito. Nasa preskon.,akong
+32,17,0.277,Habang yung light,Habang nag-i-speech may binabasa.,habang
+84,17,0.191,Nag angas ba kay GL,Habang nag-i-speech may binabasa.,nag
+92,17,0.169,E may pera yung tatay mo tapos may yaya ka dati.,Habang nag-i-speech may binabasa.,may
+113,17,0.164,Hinawa ka talaga parang badang nag-init.,Habang nag-i-speech may binabasa.,nag
+127,17,0.153,"Manalo matalo, may pan ticket na ako sa may chemical romance",Habang nag-i-speech may binabasa.,may
+83,18,0.17,Walang kasama na karamay,Sabay labas ng litrato ng mga may black eye niyang kasama.,kasama
+88,18,0.212,Dapat meron ka rin galawang labas-labas tanganan.,Sabay labas ng litrato ng mga may black eye niyang kasama.,labas
+9,19,0.183,yung titi kong bakat.,Eto nga po pala yung mga tropa kong ginulpi ng parak sa kalsada.,yung
+18,19,0.21,Ayun pala sa lahat!,Eto nga po pala yung mga tropa kong ginulpi ng parak sa kalsada.,pala
+47,19,0.183,"Eto, bumalik ka na",Eto nga po pala yung mga tropa kong ginulpi ng parak sa kalsada.,eto
+59,19,0.182,"Pero eto, sinungaling sa verse.",Eto nga po pala yung mga tropa kong ginulpi ng parak sa kalsada.,eto
+109,19,0.177,"Papahawak rin pala,",Eto nga po pala yung mga tropa kong ginulpi ng parak sa kalsada.,pala
+4,20,0.152,ba't yung DMs ko,"Ang tanong ko, Tang Inaka",
+13,20,0.318,"tang ina,","Ang tanong ko, Tang Inaka",tang
+26,20,0.284,Pamilya ko ang FlipTop,"Ang tanong ko, Tang Inaka",
+102,20,0.16,Hawakan ko ba?,"Ang tanong ko, Tang Inaka",
+122,20,0.23,"ang tingin ko sa'yo, pera!","Ang tanong ko, Tang Inaka",
+137,21,0.273,Ang gusto namin,Anong gagawin namin sa picture ng mga panda?,
+50,22,0.172,kasi nang gagamot ka,"Pa-80s, 80s ka pa kasi eh","ka, kasi"
+52,22,0.251,tangina na nakakasakit ka pa.,"Pa-80s, 80s ka pa kasi eh",ka
+70,22,0.159,At kesa lumabis pa yan,"Pa-80s, 80s ka pa kasi eh",
+71,22,0.17,Umuwi ka na kasi dito,"Pa-80s, 80s ka pa kasi eh","ka, kasi"
+100,22,0.193,Wirdo eh.,"Pa-80s, 80s ka pa kasi eh",eh
+101,22,0.3,Ayaw pa ka pakahawak sa kwelyo eh.,"Pa-80s, 80s ka pa kasi eh","eh, ka"
+141,22,0.249,Buti pa yung mga kalabang Bisaya eh,"Pa-80s, 80s ka pa kasi eh",eh
+4,23,0.182,ba't yung DMs ko,Ba't paayaw nito kay Lord?,t
+7,23,0.265,"di ba,",Ba't paayaw nito kay Lord?,
+46,23,0.173,O di ba ang tanga?,Ba't paayaw nito kay Lord?,
+84,23,0.341,Nag angas ba kay GL,Ba't paayaw nito kay Lord?,kay
+102,23,0.192,Hawakan ko ba?,Ba't paayaw nito kay Lord?,
+11,24,0.168,lalaking para sa lahat.,E para na rin kayo nagpepenitahin siya,
+14,24,0.16,pinag-aagawan daw siya.,E para na rin kayo nagpepenitahin siya,siya
+41,24,0.24,na nagka-PTSD siya.,E para na rin kayo nagpepenitahin siya,siya
+45,24,0.17,kahit medik lang siya.,E para na rin kayo nagpepenitahin siya,siya
+62,24,0.307,Di kayo kailangan para mapabuti ako.,E para na rin kayo nagpepenitahin siya,kayo
+75,24,0.177,Kasi may kanta siya,E para na rin kayo nagpepenitahin siya,siya
+109,24,0.221,"Papahawak rin pala,",E para na rin kayo nagpepenitahin siya,
+124,24,0.167,"Para na sa mga tao, kaya pinaganda performance",E para na rin kayo nagpepenitahin siya,
+130,24,0.161,Kaya nga siya ang boy,E para na rin kayo nagpepenitahin siya,siya
+158,24,0.182,Nanay mo lang tinira pero lahat na kayo alipin,E para na rin kayo nagpepenitahin siya,kayo
+141,25,0.159,Buti pa yung mga kalabang Bisaya eh,Tuwing yung mga pulis,yung
+152,25,0.265,Yung mga magulang mo,Tuwing yung mga pulis,yung
+62,26,0.187,Di kayo kailangan para mapabuti ako.,Hinahataw kayo sa likod,kayo
+158,26,0.154,Nanay mo lang tinira pero lahat na kayo alipin,Hinahataw kayo sa likod,kayo
+14,28,0.182,pinag-aagawan daw siya.,Na nahuli siya ng pulis,siya
+16,28,0.249,Pinag-aagawan siya ng mga tatay,Na nahuli siya ng pulis,siya
+41,28,0.274,na nagka-PTSD siya.,Na nahuli siya ng pulis,siya
+45,28,0.193,kahit medik lang siya.,Na nahuli siya ng pulis,siya
+49,28,0.155,na magbalik ka na,Na nahuli siya ng pulis,
+75,28,0.202,Kasi may kanta siya,Na nahuli siya ng pulis,siya
+89,28,0.164,"Sabi na sa Wirdo Song, may mental health problem siya.",Na nahuli siya ng pulis,siya
+130,28,0.183,Kaya nga siya ang boy,Na nahuli siya ng pulis,siya
+17,29,0.247,kasi yung nanay niya ginang-BANG!,Yung niyayabang niya ng lubusan,yung
+110,29,0.188,kailangan lang niya lang kiligin!,Yung niyayabang niya ng lubusan,
+14,30,0.325,pinag-aagawan daw siya.,Kasi nakatakas naman daw siya sa kinuukulan,"daw, siya"
+41,30,0.159,na nagka-PTSD siya.,Kasi nakatakas naman daw siya sa kinuukulan,siya
+45,30,0.152,kahit medik lang siya.,Kasi nakatakas naman daw siya sa kinuukulan,siya
+75,30,0.285,Kasi may kanta siya,Kasi nakatakas naman daw siya sa kinuukulan,"kasi, siya"
+29,31,0.192,Puro reference ka lang,"Ulol, kusa ka lang nilang pinakawalan",ka
+110,31,0.164,kailangan lang niya lang kiligin!,"Ulol, kusa ka lang nilang pinakawalan",
+114,31,0.276,"Kung tingin mo kupal ka, ulol.","Ulol, kusa ka lang nilang pinakawalan","ka, ulol"
+50,32,0.216,kasi nang gagamot ka,kasi dagdag pa lamunin ka sa kulungan.,"ka, kasi"
+52,32,0.203,tangina na nakakasakit ka pa.,kasi dagdag pa lamunin ka sa kulungan.,ka
+71,32,0.214,Umuwi ka na kasi dito,kasi dagdag pa lamunin ka sa kulungan.,"ka, kasi"
+101,32,0.203,Ayaw pa ka pakahawak sa kwelyo eh.,kasi dagdag pa lamunin ka sa kulungan.,ka
+13,33,0.523,"tang ina,","Tang ina, ang bait pa nga nila eh.","ina, tang"
+100,33,0.225,Wirdo eh.,"Tang ina, ang bait pa nga nila eh.",eh
+101,33,0.205,Ayaw pa ka pakahawak sa kwelyo eh.,"Tang ina, ang bait pa nga nila eh.",eh
+115,33,0.168,"yang ina , hindi ka legit.","Tang ina, ang bait pa nga nila eh.",ina
+130,33,0.27,Kaya nga siya ang boy,"Tang ina, ang bait pa nga nila eh.",nga
+141,33,0.209,Buti pa yung mga kalabang Bisaya eh,"Tang ina, ang bait pa nga nila eh.",eh
+145,33,0.181,Kantotan ng magulang nila,"Tang ina, ang bait pa nga nila eh.",
+146,33,0.181,Kantotan ng magulang nila,"Tang ina, ang bait pa nga nila eh.",
+149,33,0.176,Kantota ng magulang nila,"Tang ina, ang bait pa nga nila eh.",
+153,33,0.19,"Putang ina, rape","Tang ina, ang bait pa nga nila eh.",ina
+1,34,0.225,Hindi na ako champion.,"Kung ako yung pulis,",ako
+3,34,0.419,"Kung di ako champion,","Kung ako yung pulis,","ako, kung"
+23,34,0.167,Kung kanyang angle na sinisikap,"Kung ako yung pulis,",kung
+24,34,0.165,Kung tingin mo wala akong pamilya,"Kung ako yung pulis,",kung
+61,34,0.176,"Pero ako, sobrang galing.","Kung ako yung pulis,",ako
+62,34,0.161,Di kayo kailangan para mapabuti ako.,"Kung ako yung pulis,",ako
+64,34,0.213,nung tinutuli ako.,"Kung ako yung pulis,",ako
+72,34,0.162,Kung mahilig ka talaga sa mga kano,"Kung ako yung pulis,",kung
+76,34,0.297,Ako ay,"Kung ako yung pulis,",ako
+114,34,0.165,"Kung tingin mo kupal ka, ulol.","Kung ako yung pulis,",kung
+120,34,0.203,Lumaban ako kasi 500 lang yung pangnoche buena.,"Kung ako yung pulis,","ako, yung"
+121,34,0.165,"Kung tingin mo sa aking kompetensya,","Kung ako yung pulis,",kung
+4,35,0.171,ba't yung DMs ko,armalite yung bibit-biting ko sa gitna ng kaguluhan.,yung
+131,35,0.158,Pasensya ko yung buhay mo,armalite yung bibit-biting ko sa gitna ng kaguluhan.,yung
+81,36,0.174,At imaginary mga kakaaway,Tututukan ko at pupuruhan tong mga tangang nagkukumpulan.,
+4,37,0.237,ba't yung DMs ko,Raratratin ko ng sukdulan yung matitigas yung na bumbunan,yung
+39,37,0.161,yung backstory.,Raratratin ko ng sukdulan yung matitigas yung na bumbunan,yung
+63,37,0.151,Kasi huling kita ko ng nurse,Raratratin ko ng sukdulan yung matitigas yung na bumbunan,
+131,37,0.219,Pasensya ko yung buhay mo,Raratratin ko ng sukdulan yung matitigas yung na bumbunan,yung
+32,38,0.212,Habang yung light,habang hinahayag ni Remulya na walang nangyayari na putukan.,habang
+38,38,0.28,na walang laman,habang hinahayag ni Remulya na walang nangyayari na putukan.,walang
+49,38,0.191,na magbalik ka na,habang hinahayag ni Remulya na walang nangyayari na putukan.,
+83,38,0.234,Walang kasama na karamay,habang hinahayag ni Remulya na walang nangyayari na putukan.,walang
+13,39,0.568,"tang ina,","Tang ina, kung galit ka sa mga pulis,","ina, tang"
+72,39,0.298,Kung mahilig ka talaga sa mga kano,"Tang ina, kung galit ka sa mga pulis,","ka, kung"
+114,39,0.182,"Kung tingin mo kupal ka, ulol.","Tang ina, kung galit ka sa mga pulis,","ka, kung"
+115,39,0.263,"yang ina , hindi ka legit.","Tang ina, kung galit ka sa mga pulis,","ina, ka"
+121,39,0.157,"Kung tingin mo sa aking kompetensya,","Tang ina, kung galit ka sa mga pulis,",kung
+153,39,0.206,"Putang ina, rape","Tang ina, kung galit ka sa mga pulis,",ina
+1,41,0.267,Hindi na ako champion.,Hindi na maiibsan yung kahirapan,hindi
+49,41,0.153,na magbalik ka na,Hindi na maiibsan yung kahirapan,
+68,41,0.16,Hindi PTSD ang gago.,Hindi na maiibsan yung kahirapan,hindi
+98,41,0.185,Hindi yan biling.,Hindi na maiibsan yung kahirapan,hindi
+136,41,0.202,Hindi yan kailangan,Hindi na maiibsan yung kahirapan,hindi
+20,42,0.164,Malamang angels neto pang engot na naman.,kahit anong pilit pang pagsulong.,pang
+45,42,0.22,kahit medik lang siya.,kahit anong pilit pang pagsulong.,kahit
+99,42,0.189,"Trip ngayon, pang nerdo eh.",kahit anong pilit pang pagsulong.,pang
+142,42,0.192,Pinoy talaga kahit i-hate,kahit anong pilit pang pagsulong.,kahit
+7,44,0.176,"di ba,",Pero di na kita kailangan barilin kasi mamamatay ka naman na sa gutom,di
+47,44,0.161,"Eto, bumalik ka na",Pero di na kita kailangan barilin kasi mamamatay ka naman na sa gutom,ka
+49,44,0.263,na magbalik ka na,Pero di na kita kailangan barilin kasi mamamatay ka naman na sa gutom,ka
+50,44,0.166,kasi nang gagamot ka,Pero di na kita kailangan barilin kasi mamamatay ka naman na sa gutom,"ka, kasi"
+52,44,0.152,tangina na nakakasakit ka pa.,Pero di na kita kailangan barilin kasi mamamatay ka naman na sa gutom,ka
+59,44,0.162,"Pero eto, sinungaling sa verse.",Pero di na kita kailangan barilin kasi mamamatay ka naman na sa gutom,
+62,44,0.224,Di kayo kailangan para mapabuti ako.,Pero di na kita kailangan barilin kasi mamamatay ka naman na sa gutom,"di, kailangan"
+63,44,0.206,Kasi huling kita ko ng nurse,Pero di na kita kailangan barilin kasi mamamatay ka naman na sa gutom,"kasi, kita"
+71,44,0.248,Umuwi ka na kasi dito,Pero di na kita kailangan barilin kasi mamamatay ka naman na sa gutom,"ka, kasi"
+73,44,0.183,Ipapasok kita sa BPO,Pero di na kita kailangan barilin kasi mamamatay ka naman na sa gutom,kita
+85,44,0.156,tangina pares lang di naman lumalabas ng bahay.,Pero di na kita kailangan barilin kasi mamamatay ka naman na sa gutom,di
+94,44,0.161,Di ka makampante at papakampamatake.,Pero di na kita kailangan barilin kasi mamamatay ka naman na sa gutom,"di, ka"
+136,44,0.196,Hindi yan kailangan,Pero di na kita kailangan barilin kasi mamamatay ka naman na sa gutom,kailangan
+148,44,0.191,Mahal kita,Pero di na kita kailangan barilin kasi mamamatay ka naman na sa gutom,kita
+158,44,0.158,Nanay mo lang tinira pero lahat na kayo alipin,Pero di na kita kailangan barilin kasi mamamatay ka naman na sa gutom,
+5,45,0.165,ang dami mga chicks?,Ang sarap lait-laitin ang patay-gutom na hampas lupang to,
+8,45,0.152,ang dami nang hangad,Ang sarap lait-laitin ang patay-gutom na hampas lupang to,
+26,45,0.173,Pamilya ko ang FlipTop,Ang sarap lait-laitin ang patay-gutom na hampas lupang to,
+27,45,0.158,Inang to?,Ang sarap lait-laitin ang patay-gutom na hampas lupang to,
+46,45,0.169,O di ba ang tanga?,Ang sarap lait-laitin ang patay-gutom na hampas lupang to,
+60,45,0.19,Bullshit na to.,Ang sarap lait-laitin ang patay-gutom na hampas lupang to,
+68,45,0.163,Hindi PTSD ang gago.,Ang sarap lait-laitin ang patay-gutom na hampas lupang to,
+96,45,0.15,Ang tawag dyan maarte.,Ang sarap lait-laitin ang patay-gutom na hampas lupang to,
+130,45,0.155,Kaya nga siya ang boy,Ang sarap lait-laitin ang patay-gutom na hampas lupang to,
+137,45,0.186,Ang gusto namin,Ang sarap lait-laitin ang patay-gutom na hampas lupang to,
+139,45,0.154,Yan ang totoong digmahan,Ang sarap lait-laitin ang patay-gutom na hampas lupang to,
+131,46,0.178,Pasensya ko yung buhay mo,Ang sarap ding iboto ulit ni Marcos para lalo magkandaletse-letse buhay mo,buhay
+17,47,0.209,kasi yung nanay niya ginang-BANG!,Gusto mo bang maibsan yung gutom na dinaranas mo ng sobra?,"bang, yung"
+131,47,0.18,Pasensya ko yung buhay mo,Gusto mo bang maibsan yung gutom na dinaranas mo ng sobra?,yung
+137,47,0.193,Ang gusto namin,Gusto mo bang maibsan yung gutom na dinaranas mo ng sobra?,gusto
+152,47,0.236,Yung mga magulang mo,Gusto mo bang maibsan yung gutom na dinaranas mo ng sobra?,yung
+159,47,0.151,"Tatay mo general, nanay mo general cleaning",Gusto mo bang maibsan yung gutom na dinaranas mo ng sobra?,
+49,48,0.156,na magbalik ka na,"Magsimba ka araw-araw, may libre doon na ostya.",ka
+51,48,0.197,ng alam doon,"Magsimba ka araw-araw, may libre doon na ostya.",doon
+92,48,0.153,E may pera yung tatay mo tapos may yaya ka dati.,"Magsimba ka araw-araw, may libre doon na ostya.","ka, may"
+67,49,0.366,Puta fuck shit naman.,Offensive shit.,shit
+1,50,0.216,Hindi na ako champion.,Yari na naman ako nito sa Reddit.,ako
+56,50,0.155,or nurse lang naman.,Yari na naman ako nito sa Reddit.,
+76,50,0.197,Ako ay,Yari na naman ako nito sa Reddit.,ako
+1,51,0.281,Hindi na ako champion.,Pauulan na na naman ako ng pahaging.,ako
+6,51,0.191,"Sabi na,",Pauulan na na naman ako ng pahaging.,
+20,51,0.182,Malamang angels neto pang engot na naman.,Pauulan na na naman ako ng pahaging.,
+49,51,0.255,na magbalik ka na,Pauulan na na naman ako ng pahaging.,
+56,51,0.154,or nurse lang naman.,Pauulan na na naman ako ng pahaging.,
+76,51,0.196,Ako ay,Pauulan na na naman ako ng pahaging.,ako
+85,51,0.165,tangina pares lang di naman lumalabas ng bahay.,Pauulan na na naman ako ng pahaging.,
+13,52,0.288,"tang ina,",Tang inakasing FlipTop sa Reddit yan.,tang
+26,52,0.258,Pamilya ko ang FlipTop,Tang inakasing FlipTop sa Reddit yan.,fliptop
+34,52,0.25,Hanggang mag-FlipTop,Tang inakasing FlipTop sa Reddit yan.,fliptop
+69,52,0.198,Rabis na yan.,Tang inakasing FlipTop sa Reddit yan.,yan
+98,52,0.185,Hindi yan biling.,Tang inakasing FlipTop sa Reddit yan.,yan
+136,52,0.203,Hindi yan kailangan,Tang inakasing FlipTop sa Reddit yan.,yan
+139,52,0.152,Yan ang totoong digmahan,Tang inakasing FlipTop sa Reddit yan.,yan
+7,54,0.192,"di ba,",Alam niyo ba ang gano'ng kasupot tong tinatawag niyo,
+46,54,0.213,O di ba ang tanga?,Alam niyo ba ang gano'ng kasupot tong tinatawag niyo,
+51,54,0.277,ng alam doon,Alam niyo ba ang gano'ng kasupot tong tinatawag niyo,alam
+26,55,0.156,Pamilya ko ang FlipTop,Ang pinakamaangas na Gen Z?,
+46,55,0.152,O di ba ang tanga?,Ang pinakamaangas na Gen Z?,
+49,55,0.157,na magbalik ka na,Ang pinakamaangas na Gen Z?,
+137,55,0.168,Ang gusto namin,Ang pinakamaangas na Gen Z?,
+6,56,0.477,"Sabi na,",Sabi niya sa podcast,sabi
+17,56,0.204,kasi yung nanay niya ginang-BANG!,Sabi niya sa podcast,
+89,56,0.226,"Sabi na sa Wirdo Song, may mental health problem siya.",Sabi niya sa podcast,sabi
+93,56,0.272,"Sabi, yaya ka grabe.",Sabi niya sa podcast,sabi
+110,56,0.208,kailangan lang niya lang kiligin!,Sabi niya sa podcast,
+21,57,0.179,Sabihin ko wala akong pamilya kahit meron pa naman.,Kaya ko lang naman dinamay si LilJohn,
+56,57,0.246,or nurse lang naman.,Kaya ko lang naman dinamay si LilJohn,
+85,57,0.171,tangina pares lang di naman lumalabas ng bahay.,Kaya ko lang naman dinamay si LilJohn,
+110,57,0.167,kailangan lang niya lang kiligin!,Kaya ko lang naman dinamay si LilJohn,
+125,57,0.19,"Pera lang habol ko, tarantado",Kaya ko lang naman dinamay si LilJohn,
+24,58,0.165,Kung tingin mo wala akong pamilya,Kasi natatakot akong idamay ni Slockone,akong
+9,59,0.316,yung titi kong bakat.,yung mga tropa kong nagpamatay,yung
+152,59,0.235,Yung mga magulang mo,yung mga tropa kong nagpamatay,yung
+9,60,0.202,yung titi kong bakat.,Na binigyan kong pugay publicly,
+92,61,0.211,E may pera yung tatay mo tapos may yaya ka dati.,So may mga tropa ka palang nagpakamatay,"ka, may"
+7,66,0.198,"di ba,","Mga tropang, di mo natulungan nung humingi na saklolo?",di
+64,66,0.195,nung tinutuli ako.,"Mga tropang, di mo natulungan nung humingi na saklolo?",nung
+152,66,0.184,Yung mga magulang mo,"Mga tropang, di mo natulungan nung humingi na saklolo?",
+1,67,0.236,Hindi na ako champion.,Hindi na nila kailangan ng papugay mo,hindi
+62,67,0.19,Di kayo kailangan para mapabuti ako.,Hindi na nila kailangan ng papugay mo,kailangan
+98,67,0.163,Hindi yan biling.,Hindi na nila kailangan ng papugay mo,hindi
+110,67,0.191,kailangan lang niya lang kiligin!,Hindi na nila kailangan ng papugay mo,kailangan
+136,67,0.464,Hindi yan kailangan,Hindi na nila kailangan ng papugay mo,"hindi, kailangan"
+145,67,0.305,Kantotan ng magulang nila,Hindi na nila kailangan ng papugay mo,
+146,67,0.305,Kantotan ng magulang nila,Hindi na nila kailangan ng papugay mo,
+149,67,0.297,Kantota ng magulang nila,Hindi na nila kailangan ng papugay mo,
+52,70,0.256,tangina na nakakasakit ka pa.,Magkaroon ng mga kaibigan na depres tangina?,tangina
+85,70,0.195,tangina pares lang di naman lumalabas ng bahay.,Magkaroon ng mga kaibigan na depres tangina?,tangina
+107,70,0.299,"Nahawakan na, tangina!",Magkaroon ng mga kaibigan na depres tangina?,tangina
+74,71,0.255,Ayaw na umuwi dito,Ayaw mo yun? Marami kang gamit na mabuburaot,ayaw
+101,71,0.162,Ayaw pa ka pakahawak sa kwelyo eh.,Ayaw mo yun? Marami kang gamit na mabuburaot,ayaw
+126,71,0.186,Wala kang importance,Ayaw mo yun? Marami kang gamit na mabuburaot,kang
+49,72,0.158,na magbalik ka na,pag-deads na sila?,
+69,74,0.297,Rabis na yan.,Kasalanan mo yan.,yan
+70,74,0.217,At kesa lumabis pa yan,Kasalanan mo yan.,yan
+95,74,0.19,Kaya hindi mental problem yan pare.,Kasalanan mo yan.,yan
+98,74,0.278,Hindi yan biling.,Kasalanan mo yan.,yan
+136,74,0.305,Hindi yan kailangan,Kasalanan mo yan.,yan
+139,74,0.227,Yan ang totoong digmahan,Kasalanan mo yan.,yan
+152,74,0.17,Yung mga magulang mo,Kasalanan mo yan.,
+159,74,0.15,"Tatay mo general, nanay mo general cleaning",Kasalanan mo yan.,
+31,76,0.172,Mga pinanood na gory,sa mga suicidal na rapper.,
+49,76,0.154,na magbalik ka na,sa mga suicidal na rapper.,
+57,76,0.168,"O, walang masama sa mga nurse.",sa mga suicidal na rapper.,
+119,76,0.175,Wala akong pake na mga paninsagsatin sa eksena.,sa mga suicidal na rapper.,
+124,76,0.182,"Para na sa mga tao, kaya pinaganda performance",sa mga suicidal na rapper.,
+50,77,0.212,kasi nang gagamot ka,Hindi ka rin kasi napalo nung bata,"ka, kasi"
+64,77,0.222,nung tinutuli ako.,Hindi ka rin kasi napalo nung bata,nung
+71,77,0.21,Umuwi ka na kasi dito,Hindi ka rin kasi napalo nung bata,"ka, kasi"
+88,77,0.153,Dapat meron ka rin galawang labas-labas tanganan.,Hindi ka rin kasi napalo nung bata,ka
+109,77,0.193,"Papahawak rin pala,",Hindi ka rin kasi napalo nung bata,
+115,77,0.189,"yang ina , hindi ka legit.",Hindi ka rin kasi napalo nung bata,"hindi, ka"
+136,77,0.158,Hindi yan kailangan,Hindi ka rin kasi napalo nung bata,hindi
+22,78,0.288,Kaya egol ka na dyan,kaya ngayon binayayaan ka,"ka, kaya"
+30,78,0.183,Kaya mga bars corny,kaya ngayon binayayaan ka,kaya
+99,78,0.227,"Trip ngayon, pang nerdo eh.",kaya ngayon binayayaan ka,ngayon
+130,78,0.174,Kaya nga siya ang boy,kaya ngayon binayayaan ka,kaya
+16,79,0.182,Pinag-aagawan siya ng mga tatay,ng mga tropa na hanger.,
+31,79,0.186,Mga pinanood na gory,ng mga tropa na hanger.,
+49,79,0.166,na magbalik ka na,ng mga tropa na hanger.,
+14,80,0.203,pinag-aagawan daw siya.,Sa CR daw sila natagpuan.,daw
+51,81,0.408,ng alam doon,Doon sila nakasabit ng matagal.,doon
+14,82,0.208,pinag-aagawan daw siya.,Nakalawit pa daw yung dila.,daw
+141,82,0.16,Buti pa yung mga kalabang Bisaya eh,Nakalawit pa daw yung dila.,yung
+8,83,0.242,ang dami nang hangad,"Akala mo, nang asar.",
+50,83,0.268,kasi nang gagamot ka,"Akala mo, nang asar.",
+34,86,0.302,Hanggang mag-FlipTop,Ganun sila mag hangout,mag
+23,89,0.257,Kung kanyang angle na sinisikap,Kanya-kanyang bigte,kanyang
+80,89,0.288,Kwento ng kanyang buhay,Kanya-kanyang bigte,kanyang
+4,90,0.182,ba't yung DMs ko,"Ano, tuloy ko pa?",
+21,90,0.211,Sabihin ko wala akong pamilya kahit meron pa naman.,"Ano, tuloy ko pa?",
+26,90,0.176,Pamilya ko ang FlipTop,"Ano, tuloy ko pa?",
+52,90,0.151,tangina na nakakasakit ka pa.,"Ano, tuloy ko pa?",
+102,90,0.191,Hawakan ko ba?,"Ano, tuloy ko pa?",
+131,90,0.168,Pasensya ko yung buhay mo,"Ano, tuloy ko pa?",
+52,91,0.185,tangina na nakakasakit ka pa.,Gusto niyo pa?,
+70,91,0.164,At kesa lumabis pa yan,Gusto niyo pa?,
+118,91,0.155,Aasalan lang kita ng matindere pa.,Gusto niyo pa?,
+137,91,0.411,Ang gusto namin,Gusto niyo pa?,gusto
+71,94,0.29,Umuwi ka na kasi dito,"Well, tawag dito",dito
+74,94,0.285,Ayaw na umuwi dito,"Well, tawag dito",dito
+96,94,0.285,Ang tawag dyan maarte.,"Well, tawag dito",tawag
+134,94,0.273,Dito sa itong bayan,"Well, tawag dito",dito
+30,95,0.42,Kaya mga bars corny,Big T-bars,bars
+56,96,0.155,or nurse lang naman.,Kaya kayo naman ang aking BBTinin,
+62,96,0.161,Di kayo kailangan para mapabuti ako.,Kaya kayo naman ang aking BBTinin,kayo
+121,96,0.241,"Kung tingin mo sa aking kompetensya,",Kaya kayo naman ang aking BBTinin,
+130,96,0.256,Kaya nga siya ang boy,Kaya kayo naman ang aking BBTinin,kaya
+1,97,0.177,Hindi na ako champion.,Pero at least hindi sila,hindi
+35,97,0.16,Makilala at maging,Pero at least hindi sila,
+59,97,0.191,"Pero eto, sinungaling sa verse.",Pero at least hindi sila,
+61,97,0.208,"Pero ako, sobrang galing.",Pero at least hindi sila,
+68,97,0.15,Hindi PTSD ang gago.,Pero at least hindi sila,hindi
+81,97,0.152,At imaginary mga kakaaway,Pero at least hindi sila,
+98,97,0.174,Hindi yan biling.,Pero at least hindi sila,hindi
+112,97,0.224,Pero biglang tinwik.,Pero at least hindi sila,
+136,97,0.191,Hindi yan kailangan,Pero at least hindi sila,hindi
+158,97,0.157,Nanay mo lang tinira pero lahat na kayo alipin,Pero at least hindi sila,
+35,100,0.171,Makilala at maging,Sa sahing at duguan,
+81,100,0.163,At imaginary mga kakaaway,Sa sahing at duguan,
+11,101,0.174,lalaking para sa lahat.,Pagiging aktibista mo para sa akin ay malaking kaululan,
+54,101,0.244,akin lang to,Pagiging aktibista mo para sa akin ay malaking kaululan,akin
+76,101,0.259,Ako ay,Pagiging aktibista mo para sa akin ay malaking kaululan,
+108,102,0.178,Ang tagal mong tiniis men!,Buti pa yung mga tropa mong nagbigti,
+141,102,0.424,Buti pa yung mga kalabang Bisaya eh,Buti pa yung mga tropa mong nagbigti,"buti, yung"
+152,102,0.194,Yung mga magulang mo,Buti pa yung mga tropa mong nagbigti,yung
+75,103,0.161,Kasi may kanta siya,Ay may napatalsik na upuan,may
+76,103,0.358,Ako ay,Ay may napatalsik na upuan,
+92,103,0.186,E may pera yung tatay mo tapos may yaya ka dati.,Ay may napatalsik na upuan,may
+127,103,0.202,"Manalo matalo, may pan ticket na ako sa may chemical romance",Ay may napatalsik na upuan,may
+48,104,0.211,sa Pinas,Sa pakikibaka mo sa kalsada,
+58,104,0.155,Papuring sa inyo.,Sa pakikibaka mo sa kalsada,
+121,104,0.21,"Kung tingin mo sa aking kompetensya,",Sa pakikibaka mo sa kalsada,
+31,105,0.161,Mga pinanood na gory,Yan yung mga nakasama mo na tropa,
+69,105,0.308,Rabis na yan.,Yan yung mga nakasama mo na tropa,yan
+70,105,0.167,At kesa lumabis pa yan,Yan yung mga nakasama mo na tropa,yan
+98,105,0.215,Hindi yan biling.,Yan yung mga nakasama mo na tropa,yan
+131,105,0.177,Pasensya ko yung buhay mo,Yan yung mga nakasama mo na tropa,yung
+136,105,0.236,Hindi yan kailangan,Yan yung mga nakasama mo na tropa,yan
+139,105,0.176,Yan ang totoong digmahan,Yan yung mga nakasama mo na tropa,yan
+152,105,0.355,Yung mga magulang mo,Yan yung mga nakasama mo na tropa,yung
+83,106,0.244,Walang kasama na karamay,Sila din yung kasama mong magtago,kasama
+108,106,0.179,Ang tagal mong tiniis men!,Sila din yung kasama mong magtago,
+31,107,0.184,Mga pinanood na gory,Sa mga pulis na rumoronda,
+49,107,0.165,na magbalik ka na,Sa mga pulis na rumoronda,
+57,107,0.179,"O, walang masama sa mga nurse.",Sa mga pulis na rumoronda,
+72,107,0.159,Kung mahilig ka talaga sa mga kano,Sa mga pulis na rumoronda,
+119,107,0.187,Wala akong pake na mga paninsagsatin sa eksena.,Sa mga pulis na rumoronda,
+124,107,0.195,"Para na sa mga tao, kaya pinaganda performance",Sa mga pulis na rumoronda,
+49,108,0.162,na magbalik ka na,Nung sila na'y nangailangan,
+64,108,0.302,nung tinutuli ako.,Nung sila na'y nangailangan,nung
+11,110,0.151,lalaking para sa lahat.,Para saan pa yung pagiging anti mo,
+152,110,0.196,Yung mga magulang mo,Para saan pa yung pagiging anti mo,yung
+3,111,0.181,"Kung di ako champion,",Kung yung pagpapaamatay nila,kung
+145,111,0.268,Kantotan ng magulang nila,Kung yung pagpapaamatay nila,
+146,111,0.268,Kantotan ng magulang nila,Kung yung pagpapaamatay nila,
+149,111,0.261,Kantota ng magulang nila,Kung yung pagpapaamatay nila,
+1,112,0.331,Hindi na ako champion.,Hindi mo na kontra,hindi
+49,112,0.189,na magbalik ka na,Hindi mo na kontra,
+68,112,0.198,Hindi PTSD ang gago.,Hindi mo na kontra,hindi
+95,112,0.156,Kaya hindi mental problem yan pare.,Hindi mo na kontra,hindi
+98,112,0.229,Hindi yan biling.,Hindi mo na kontra,hindi
+115,112,0.176,"yang ina , hindi ka legit.",Hindi mo na kontra,hindi
+136,112,0.251,Hindi yan kailangan,Hindi mo na kontra,hindi
+152,112,0.173,Yung mga magulang mo,Hindi mo na kontra,
+159,112,0.152,"Tatay mo general, nanay mo general cleaning",Hindi mo na kontra,
+37,113,0.348,Puta ikaw lang yung villain,Ikaw yung salba sa salbahe.,"ikaw, yung"
+130,114,0.204,Kaya nga siya ang boy,Yung bunga nga mo pa ikalma.,nga
+131,114,0.167,Pasensya ko yung buhay mo,Yung bunga nga mo pa ikalma.,yung
+133,114,0.326,Bunga ng imperialismo,Yung bunga nga mo pa ikalma.,bunga
+141,114,0.157,Buti pa yung mga kalabang Bisaya eh,Yung bunga nga mo pa ikalma.,yung
+152,114,0.219,Yung mga magulang mo,Yung bunga nga mo pa ikalma.,yung
+49,115,0.187,na magbalik ka na,E marami-rami na rin yung bilang ng mga tropa mong nagpatiwakal na.,
+109,115,0.152,"Papahawak rin pala,",E marami-rami na rin yung bilang ng mga tropa mong nagpatiwakal na.,
+4,116,0.17,ba't yung DMs ko,"Yung iba nga na ikanta, kaya tanong ko ilan pa?",yung
+22,116,0.154,Kaya egol ka na dyan,"Yung iba nga na ikanta, kaya tanong ko ilan pa?",kaya
+130,116,0.262,Kaya nga siya ang boy,"Yung iba nga na ikanta, kaya tanong ko ilan pa?","kaya, nga"
+131,116,0.157,Pasensya ko yung buhay mo,"Yung iba nga na ikanta, kaya tanong ko ilan pa?",yung
+6,117,0.174,"Sabi na,",Tanggapin mo na lang na mas marami kang tropang natulak sa kapahamakan kesa na isalba!,
+49,117,0.233,na magbalik ka na,Tanggapin mo na lang na mas marami kang tropang natulak sa kapahamakan kesa na isalba!,
+70,117,0.151,At kesa lumabis pa yan,Tanggapin mo na lang na mas marami kang tropang natulak sa kapahamakan kesa na isalba!,kesa
+158,117,0.152,Nanay mo lang tinira pero lahat na kayo alipin,Tanggapin mo na lang na mas marami kang tropang natulak sa kapahamakan kesa na isalba!,
+53,118,0.193,I need you nurse.,Now tell me what you fight for.,
+104,118,0.346,What?,Now tell me what you fight for.,what
+105,118,0.346,What?,Now tell me what you fight for.,what
+91,119,0.236,Paano nangyari?,Paano pa kami maniniwala sa pinaglalaban mo ng hardcore?,paano
+49,120,0.181,na magbalik ka na,Kung yung inspirasyon mo sa pagrarally na si BLKD kumakantot na lang ng minor.,
+121,120,0.169,"Kung tingin mo sa aking kompetensya,",Kung yung inspirasyon mo sa pagrarally na si BLKD kumakantot na lang ng minor.,kung
+152,121,0.168,Yung mga magulang mo,"O ano, itatanggi mo?",
+69,122,0.223,Rabis na yan.,Kasi childhood superhero mo yan.,yan
+70,122,0.162,At kesa lumabis pa yan,Kasi childhood superhero mo yan.,yan
+98,122,0.208,Hindi yan biling.,Kasi childhood superhero mo yan.,yan
+136,122,0.229,Hindi yan kailangan,Kasi childhood superhero mo yan.,yan
+139,122,0.171,Yan ang totoong digmahan,Kasi childhood superhero mo yan.,yan
+110,123,0.16,kailangan lang niya lang kiligin!,O baka pinagtatakpan mo lang yung trauma mo,
+131,123,0.223,Pasensya ko yung buhay mo,O baka pinagtatakpan mo lang yung trauma mo,yung
+152,123,0.292,Yung mga magulang mo,O baka pinagtatakpan mo lang yung trauma mo,yung
+158,123,0.176,Nanay mo lang tinira pero lahat na kayo alipin,O baka pinagtatakpan mo lang yung trauma mo,
+159,123,0.187,"Tatay mo general, nanay mo general cleaning",O baka pinagtatakpan mo lang yung trauma mo,
+17,124,0.183,kasi yung nanay niya ginang-BANG!,kasi diba na-discover ka niya nung minor de edad ka pa lang?,kasi
+22,124,0.159,Kaya egol ka na dyan,kasi diba na-discover ka niya nung minor de edad ka pa lang?,ka
+29,124,0.205,Puro reference ka lang,kasi diba na-discover ka niya nung minor de edad ka pa lang?,ka
+47,124,0.177,"Eto, bumalik ka na",kasi diba na-discover ka niya nung minor de edad ka pa lang?,ka
+49,124,0.231,na magbalik ka na,kasi diba na-discover ka niya nung minor de edad ka pa lang?,ka
+50,124,0.22,kasi nang gagamot ka,kasi diba na-discover ka niya nung minor de edad ka pa lang?,"ka, kasi"
+52,124,0.248,tangina na nakakasakit ka pa.,kasi diba na-discover ka niya nung minor de edad ka pa lang?,ka
+64,124,0.161,nung tinutuli ako.,kasi diba na-discover ka niya nung minor de edad ka pa lang?,nung
+71,124,0.256,Umuwi ka na kasi dito,kasi diba na-discover ka niya nung minor de edad ka pa lang?,"ka, kasi"
+101,124,0.161,Ayaw pa ka pakahawak sa kwelyo eh.,kasi diba na-discover ka niya nung minor de edad ka pa lang?,ka
+110,124,0.233,kailangan lang niya lang kiligin!,kasi diba na-discover ka niya nung minor de edad ka pa lang?,
+111,124,0.203,"O diba, bilhin?",kasi diba na-discover ka niya nung minor de edad ka pa lang?,diba
+117,124,0.305,Diba?,kasi diba na-discover ka niya nung minor de edad ka pa lang?,diba
+14,125,0.171,pinag-aagawan daw siya.,"Tinuring mo siya na teacher,",siya
+16,125,0.154,Pinag-aagawan siya ng mga tatay,"Tinuring mo siya na teacher,",siya
+41,125,0.257,na nagka-PTSD siya.,"Tinuring mo siya na teacher,",siya
+45,125,0.182,kahit medik lang siya.,"Tinuring mo siya na teacher,",siya
+75,125,0.189,Kasi may kanta siya,"Tinuring mo siya na teacher,",siya
+89,125,0.154,"Sabi na sa Wirdo Song, may mental health problem siya.","Tinuring mo siya na teacher,",siya
+130,125,0.172,Kaya nga siya ang boy,"Tinuring mo siya na teacher,",siya
+35,126,0.15,Makilala at maging,guro at saka preacher.,
+30,127,0.155,Kaya mga bars corny,"Kaya kung si BLKD yung PDD,",kaya
+10,128,0.213,"Vitrum the people champ,",etong si Vitrum Justin Bieber.,vitrum
+7,130,0.383,"di ba,",di ba parehas kayong kontra sa War on Drugs?,di
+25,130,0.195,"Come on, bro",di ba parehas kayong kontra sa War on Drugs?,on
+46,130,0.25,O di ba ang tanga?,di ba parehas kayong kontra sa War on Drugs?,di
+12,131,0.508,"Tsaka,","Tsaka sa mga pumapatay na parak,",tsaka
+31,131,0.152,Mga pinanood na gory,"Tsaka sa mga pumapatay na parak,",
+119,131,0.154,Wala akong pake na mga paninsagsatin sa eksena.,"Tsaka sa mga pumapatay na parak,",
+124,131,0.161,"Para na sa mga tao, kaya pinaganda performance","Tsaka sa mga pumapatay na parak,",
+14,134,0.188,pinag-aagawan daw siya.,Binipigay naman daw kasi yung gusto niyo.,daw
+17,134,0.159,kasi yung nanay niya ginang-BANG!,Binipigay naman daw kasi yung gusto niyo.,"kasi, yung"
+56,134,0.152,or nurse lang naman.,Binipigay naman daw kasi yung gusto niyo.,
+137,134,0.26,Ang gusto namin,Binipigay naman daw kasi yung gusto niyo.,gusto
+2,135,0.201,"Puta, invento ka, bitch!",Puta kung makontra pa din kayo.,puta
+37,135,0.202,Puta ikaw lang yung villain,Puta kung makontra pa din kayo.,puta
+62,135,0.162,Di kayo kailangan para mapabuti ako.,Puta kung makontra pa din kayo.,kayo
+67,135,0.199,Puta fuck shit naman.,Puta kung makontra pa din kayo.,puta
+116,135,0.223,"Kasi kung wala kang puso, puta bakit ka kinilig?",Puta kung makontra pa din kayo.,"kung, puta"
+1,136,0.212,Hindi na ako champion.,"Kung ako yung presidente,",ako
+3,136,0.396,"Kung di ako champion,","Kung ako yung presidente,","ako, kung"
+23,136,0.158,Kung kanyang angle na sinisikap,"Kung ako yung presidente,",kung
+24,136,0.156,Kung tingin mo wala akong pamilya,"Kung ako yung presidente,",kung
+61,136,0.167,"Pero ako, sobrang galing.","Kung ako yung presidente,",ako
+62,136,0.152,Di kayo kailangan para mapabuti ako.,"Kung ako yung presidente,",ako
+64,136,0.202,nung tinutuli ako.,"Kung ako yung presidente,",ako
+72,136,0.154,Kung mahilig ka talaga sa mga kano,"Kung ako yung presidente,",kung
+76,136,0.281,Ako ay,"Kung ako yung presidente,",ako
+114,136,0.156,"Kung tingin mo kupal ka, ulol.","Kung ako yung presidente,",kung
+120,136,0.192,Lumaban ako kasi 500 lang yung pangnoche buena.,"Kung ako yung presidente,","ako, yung"
+121,136,0.156,"Kung tingin mo sa aking kompetensya,","Kung ako yung presidente,",kung
+1,138,0.165,Hindi na ako champion.,buta mapapadroga din ako.,ako
+3,138,0.154,"Kung di ako champion,",buta mapapadroga din ako.,ako
+64,138,0.156,nung tinutuli ako.,buta mapapadroga din ako.,ako
+76,138,0.218,Ako ay,buta mapapadroga din ako.,ako
+19,139,0.205,Sigaw ba hanggang mamatay to?,"tanginang mga to,",
+27,139,0.34,Inang to?,"tanginang mga to,",
+54,139,0.314,akin lang to,"tanginang mga to,",
+60,139,0.308,Bullshit na to.,"tanginang mga to,",
+135,139,0.214,No to US aggression,"tanginang mga to,",
+144,139,0.206,At true to the race,"tanginang mga to,",
+152,139,0.159,Yung mga magulang mo,"tanginang mga to,",
+110,142,0.161,kailangan lang niya lang kiligin!,e para lang niyang pulo versus motus,
+123,142,0.167,Andito lang talaga ako para magdala ng disturbance,e para lang niyang pulo versus motus,
+38,143,0.264,na walang laman,kasi mga walang kwenta pinaglalaban.,walang
+57,143,0.299,"O, walang masama sa mga nurse.",kasi mga walang kwenta pinaglalaban.,walang
+83,143,0.22,Walang kasama na karamay,kasi mga walang kwenta pinaglalaban.,walang
+11,144,0.175,lalaking para sa lahat.,Kaya paano kami maniniwala na yung ginagawa niyo para sa kahirapan,
+22,144,0.153,Kaya egol ka na dyan,Kaya paano kami maniniwala na yung ginagawa niyo para sa kahirapan,kaya
+91,144,0.221,Paano nangyari?,Kaya paano kami maniniwala na yung ginagawa niyo para sa kahirapan,paano
+124,144,0.247,"Para na sa mga tao, kaya pinaganda performance",Kaya paano kami maniniwala na yung ginagawa niyo para sa kahirapan,kaya
+62,145,0.22,Di kayo kailangan para mapabuti ako.,"kung yung mga pulubi nga pag nagrarali kayo, hindi kayo sinasamahan?",kayo
+158,145,0.181,Nanay mo lang tinira pero lahat na kayo alipin,"kung yung mga pulubi nga pag nagrarali kayo, hindi kayo sinasamahan?",kayo
+92,147,0.15,E may pera yung tatay mo tapos may yaya ka dati.,kung mas may napakulong pa yung ilang minutong panlalaglag ni Saldico?,"may, yung"
+152,149,0.216,Yung mga magulang mo,kung yung tinuturin yung diktador nakalibing-salibinga ng mga bayani?,yung
+110,151,0.174,kailangan lang niya lang kiligin!,"Si Erap, tamang wheelchair lang",
+76,152,0.241,Ako ay,At yung pinakulong niyo na si Duterte ay yung nagchichill sa Switzerland,
+91,153,0.192,Paano nangyari?,Ngayon paano niyo masasabi na naging makabuluhan yung ginagawa niyong pambubulabog,paano
+27,154,0.274,Inang to?,Kung pinasarap niyo lang lalo yung buhay ng mga putang inang kurakot,inang
+40,154,0.256,Dumilim lang buhay,Kung pinasarap niyo lang lalo yung buhay ng mga putang inang kurakot,buhay
+80,154,0.203,Kwento ng kanyang buhay,Kung pinasarap niyo lang lalo yung buhay ng mga putang inang kurakot,buhay
+131,154,0.198,Pasensya ko yung buhay mo,Kung pinasarap niyo lang lalo yung buhay ng mga putang inang kurakot,"buhay, yung"
+153,154,0.204,"Putang ina, rape",Kung pinasarap niyo lang lalo yung buhay ng mga putang inang kurakot,putang
+35,155,0.213,Makilala at maging,At tandaan mo,
+70,155,0.186,At kesa lumabis pa yan,At tandaan mo,
+81,155,0.202,At imaginary mga kakaaway,At tandaan mo,
+94,155,0.185,Di ka makampante at papakampamatake.,At tandaan mo,
+144,155,0.169,At true to the race,At tandaan mo,
+152,155,0.174,Yung mga magulang mo,At tandaan mo,
+159,155,0.154,"Tatay mo general, nanay mo general cleaning",At tandaan mo,
+55,156,0.499,sundalo,Sa mata ng sundalo na nawarsyak,sundalo
+79,156,0.155,Sa pagkabata ng inalay,Sa mata ng sundalo na nawarsyak,
+82,156,0.155,Sa kwarto ng nasanay,Sa mata ng sundalo na nawarsyak,
+11,157,0.232,lalaking para sa lahat.,Lahat ay walang kakampi o kalaban,lahat
+18,157,0.219,Ayun pala sa lahat!,Lahat ay walang kakampi o kalaban,lahat
+38,157,0.234,na walang laman,Lahat ay walang kakampi o kalaban,walang
+57,157,0.188,"O, walang masama sa mga nurse.",Lahat ay walang kakampi o kalaban,walang
+76,157,0.324,Ako ay,Lahat ay walang kakampi o kalaban,
+83,157,0.195,Walang kasama na karamay,Lahat ay walang kakampi o kalaban,walang
+158,157,0.155,Nanay mo lang tinira pero lahat na kayo alipin,Lahat ay walang kakampi o kalaban,lahat
+7,158,0.183,"di ba,","Sa marcha ng kamatayan, di ambag ang kaliwa at kanan",di
+46,158,0.213,O di ba ang tanga?,"Sa marcha ng kamatayan, di ambag ang kaliwa at kanan",di
+94,158,0.196,Di ka makampante at papakampamatake.,"Sa marcha ng kamatayan, di ambag ang kaliwa at kanan",di
+8,160,0.154,ang dami nang hangad,Literal ka nang may kalye sa katawan pagkatapos kitang tapaktapakan,
+50,160,0.241,kasi nang gagamot ka,Literal ka nang may kalye sa katawan pagkatapos kitang tapaktapakan,ka
+92,160,0.165,E may pera yung tatay mo tapos may yaya ka dati.,Literal ka nang may kalye sa katawan pagkatapos kitang tapaktapakan,"ka, may"
+51,161,0.203,ng alam doon,"Alam kong hiyang-hiyaan sa sarili mo, hindi mo man aminin",alam
+152,161,0.159,Yung mga magulang mo,"Alam kong hiyang-hiyaan sa sarili mo, hindi mo man aminin",
+109,162,0.16,"Papahawak rin pala,",Sira na rin kredibilidad mo pagkatapos kitang lait-laitin,
+7,163,0.163,"di ba,","Di lang mga buto niya, pati paniniwala niya yung nagawa o dingbaliin",di
+17,163,0.262,kasi yung nanay niya ginang-BANG!,"Di lang mga buto niya, pati paniniwala niya yung nagawa o dingbaliin",yung
+110,163,0.347,kailangan lang niya lang kiligin!,"Di lang mga buto niya, pati paniniwala niya yung nagawa o dingbaliin",
+21,164,0.168,Sabihin ko wala akong pamilya kahit meron pa naman.,"Kaya sa mga dickryder nito, ngayon niyo sabihin,",sabihin
+30,164,0.207,Kaya mga bars corny,"Kaya sa mga dickryder nito, ngayon niyo sabihin,",kaya
+99,164,0.166,"Trip ngayon, pang nerdo eh.","Kaya sa mga dickryder nito, ngayon niyo sabihin,",ngayon
+124,164,0.199,"Para na sa mga tao, kaya pinaganda performance","Kaya sa mga dickryder nito, ngayon niyo sabihin,",kaya
